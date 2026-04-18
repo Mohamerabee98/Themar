@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>THIMAR-FOODS | Recipes</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet"> 
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        body[dir="rtl"], body.rtl {
+            font-family: 'Tajawal', Arial, sans-serif !important;
+        }
+        body:not([dir="rtl"]):not(.rtl) {
+            font-family: 'Open Sans', Arial, sans-serif !important;
+        }
+        body[dir="rtl"] h1,
+        body[dir="rtl"] h2,
+        body[dir="rtl"] h3,
+        body[dir="rtl"] h4,
+        body[dir="rtl"] h5,
+        body[dir="rtl"] h6,
+        body.rtl h1,
+        body.rtl h2,
+        body.rtl h3,
+        body.rtl h4,
+        body.rtl h5,
+        body.rtl h6 {
+            font-family: 'Tajawal', Arial, sans-serif !important;
+            font-weight: 700 !important;
+        }
+        /* Footer spacing and alignment - unified for all pages */
+        .footer .row.g-5 > div {
+            margin-bottom: 24px;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+        .footer .d-flex.pt-3 {
+            gap: 8px;
+        }
+        .footer .btn-link {
+            margin-bottom: 6px;
+            padding-left: 0;
+            padding-right: 0;
+        }
+        .footer .text-light.mb-4 {
+            margin-bottom: 16px !important;
+        }
+        .footer .mb-0 {
+            margin-bottom: 8px !important;
+        }
+        .footer .copyright {
+            padding-top: 12px;
+            padding-bottom: 8px;
+            font-size: 15px;
+        }
+        .footer .copyright .row > div {
+            margin-bottom: 0 !important;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+        .footer .copyright a {
+            margin-left: 4px;
+            margin-right: 4px;
+        }
+        @media (max-width: 767px) {
+            .footer .row.g-5 > div {
+                margin-bottom: 16px;
+                padding-left: 8px;
+                padding-right: 8px;
+            }
+            .footer .copyright .row > div {
+                text-align: center !important;
+                padding-left: 8px;
+                padding-right: 8px;
+            }
+        }
+        /* RTL paddings and margins for elements */
+        body[dir="rtl"] .container,
+        body.rtl .container {
+            padding-right: 16px !important;
+            padding-left: 0 !important;
+        }
+        body[dir="rtl"] .text-start,
+        body.rtl .text-start {
+            text-align: right !important;
+        }
+        body[dir="rtl"] .text-end,
+        body.rtl .text-end {
+            text-align: left !important;
+        }
+        body[dir="rtl"] .me-1,
+        body.rtl .me-1 { margin-left: 0.25rem !important; margin-right: 0 !important; }
+        body[dir="rtl"] .me-2,
+        body.rtl .me-2 { margin-left: 0.5rem !important; margin-right: 0 !important; }
+        body[dir="rtl"] .me-3,
+        body.rtl .me-3 { margin-left: 1rem !important; margin-right: 0 !important; }
+        body[dir="rtl"] .ms-1,
+        body.rtl .ms-1 { margin-right: 0.25rem !important; margin-left: 0 !important; }
+        body[dir="rtl"] .ms-2,
+        body.rtl .ms-2 { margin-right: 0.5rem !important; margin-left: 0 !important; }
+        body[dir="rtl"] .ms-3,
+        body.rtl .ms-3 { margin-right: 1rem !important; margin-left: 0 !important; }
+        body[dir="rtl"] .ps-5,
+        body.rtl .ps-5 { padding-right: 3rem !important; padding-left: 0 !important; }
+        body[dir="rtl"] .pe-0,
+        body.rtl .pe-0 { padding-left: 0 !important; padding-right: 0 !important; }
+        body[dir="rtl"] .text-left,
+        body.rtl .text-left { text-align: right !important; }
+        body[dir="rtl"] .text-right,
+        body.rtl .text-right { text-align: left !important; }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+ <!-- Navbar Start -->
+    <div class="container-fluid fixed-top px-0 wow fadeIn" data-wow-delay="0.1s">
+        <div class="top-bar row gx-0 align-items-center d-none d-lg-flex">
+            <div class="col-lg-6 px-5 text-start text-primary">
+                <small><i class="fa fa-map-marker-alt me-2"></i>
+                    <a href="https://www.google.com/maps/place/Thimar+company+for+food+manufacturing+and+packaging/@29.9739846,31.4990137,19.42z/data=!4m10!1m2!2m1!1smap+thimar+foods!3m6!1s0x1458236901f219d3:0x1face4708de44d2a!8m2!3d29.9741062!4d31.4997175!15sChBtYXAgdGhpbWFyIGZvb2RzkgEMbWFudWZhY3R1cmVyqgFAEAEqCiIGdGhpbWFyKAAyHhABIhpdfd9nCOsiYEEfYZ5P0WrA6AmenOPMtURWjzIQEAIiDHRoaW1hciBmb29kc-ABAA!16s%2Fg%2F11rr319kry?entry=ttu&g_ep=EgoyMDI1MDUwNy4wIKXMDSoASAFQAw%3D%3D"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="text-primary text-decoration-none hover-text-primary"
+                   data-lang="topBarLocation">New Cairo, Egypt</a>
+            </small>
+            <small class="ms-4"><i class="fa fa-envelope me-2"></i><span data-lang="topBarEmail">info@Thimar-foods.com</span></small>
+        </div>
+        <div class="col-lg-6 px-5 text-end text-primary">
+            <small data-lang="followUs">Follow us:</small>
+            <a class="text-primary ms-3" href="https://www.facebook.com/thimarfoods1?ref=pages_you_manage#"><i class="fab fa-facebook-f"></i></a>
+            <a class="text-primary ms-3" href="https://eg.linkedin.com/company/thimarfoods"><i class="fab fa-linkedin-in"></i></a>
+            <a class="text-primary ms-3" href="https://www.instagram.com/thimarfoods"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-light py-lg-0 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+        <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+            <img src="img/logo.png" width="100px" alt="#" />
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-3 p-lg-0 gap-lg-2 gap-1">
+                <a href="index.html" class="nav-item nav-link active px-3" id="nav-home"></a>
+                <a href="about.html" class="nav-item nav-link px-3" id="nav-about"></a>
+                <a href="product.html" class="nav-item nav-link px-3" id="nav-products"></a>
+                <a href="contact.html" class="nav-item nav-link px-3" id="nav-contact"></a>
+            </div>
+            <div class="d-flex align-items-center ms-lg-3 ms-1">
+                <a href="#" class="dropdown-item" id="lang-en">English</a>
+                <a href="#" class="dropdown-item ms-2" id="lang-ar">العربية</a>
+            </div>
+        </div>
+    </nav>
+</div>
+    <!-- Navbar End -->
+
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header wow fadeIn" data-wow-delay="0.1s">
+        <div class="container">
+            <h1 id="blog-title" class="display-3 mb-3 animated slideInDown">Blog</h1>
+            <nav aria-label="breadcrumb animated slideInDown">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a id="breadcrumb-home" class="text-body" href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a id="breadcrumb-pages" class="text-body">Pages</a></li>
+                    <li class="breadcrumb-item text-dark active" aria-current="page" id="breadcrumb-blog">Blog</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid bg-light bg-icon py-6">
+        <div class="container">
+            <div class="section-header text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+                <h1 id="blog-headline" class="display-5 mb-3">Thimar Blogs</h1>
+               <!-- <p>Tempor ut dolore lorem kasd vero ipsum sit eirmod sit. Ipsum diam justo sed rebum vero dolor duo.</p>-->
+            </div>
+            <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
+                <div class="testimonial-item position-relative bg-white p-5 mt-4">
+                    <i class="fa fa-quote-left fa-3x text-primary position-absolute top-0 start-0 mt-n4 ms-5"></i>
+                    <p class="mb-3">5 Creative Ways to Spice Up Your Hummus: Hummus is amazing on its own, but why stop there? In this post we'll share five mouth-watering hacks to transform ordinary hummus into extraordinary eats, from adding crunchy toppings to blending in superfood boosters. Get ready to wow your taste buds and impress your friends!</p>
+                   <!--- <div class="d-flex align-items-center">
+                        <img class="flex-shrink-0 rounded-circle" src="img/testimonial-1.jpg" alt="">
+                        <div class="ms-3">
+                            <h5 class="mb-1">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                    </div>-->
+                </div>
+                <div class="testimonial-item position-relative bg-white p-5 mt-4">
+                    <i class="fa fa-quote-left fa-3x text-primary position-absolute top-0 start-0 mt-n4 ms-5"></i>
+                    <p class="mb-3">How to Host the Ultimate Mezze Night: Love Mediterranean flavors? Gather your friends for a laid-back evening of dips, salads, and good vibes. We’ll walk you through setting up a picture-perfect mezze spread (think colorful veggies, fresh bread, and all your favorite Thimar dips), plus playlist and prep tips so you can relax and enjoy.</p>
+                   <!--- <div class="d-flex align-items-center">
+                        <img class="flex-shrink-0 rounded-circle" src="img/testimonial-1.jpg" alt="">
+                        <div class="ms-3">
+                            <h5 class="mb-1">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                    </div>-->
+                </div>
+                <div class="testimonial-item position-relative bg-white p-5 mt-4">
+                    <i class="fa fa-quote-left fa-3x text-primary position-absolute top-0 start-0 mt-n4 ms-5"></i>
+                    <p class="mb-3">Tahini: The Superfood You’ve Been Overlooking: Tahini isn’t just tasty – it’s a nutrition powerhouse. This post explores the health benefits of tahini (hello, calcium and antioxidants), plus easy ways to use it beyond hummus. Spoiler: Drizzle on salads, mix into smoothies, and fall in love all over again with this creamy Middle Eastern staple.</p>
+                   <!--- <div class="d-flex align-items-center">
+                        <img class="flex-shrink-0 rounded-circle" src="img/testimonial-1.jpg" alt="">
+                        <div class="ms-3">
+                            <h5 class="mb-1">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                    </div>-->
+                </div>
+                <div class="testimonial-item position-relative bg-white p-5 mt-4">
+                    <i class="fa fa-quote-left fa-3x text-primary position-absolute top-0 start-0 mt-n4 ms-5"></i>
+                    <p class="mb-3">Discover Cairo’s Food Markets (Without Leaving Home): Take a virtual tour of Cairo’s bustling spice souks and stalls to see where our journey began. We’ll dive into must-try Egyptian street food – from ful to falafel – and share tips for recreating those bold flavors with Thimar dips in your own kitchen. It’s like a mini-vacation for your taste buds!</p>
+                   <!--- <div class="d-flex align-items-center">
+                        <img class="flex-shrink-0 rounded-circle" src="img/testimonial-1.jpg" alt="">
+                        <div class="ms-3">
+                            <h5 class="mb-1">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                    </div>-->
+                </div>
+                <div class="testimonial-item position-relative bg-white p-5 mt-4">
+                    <i class="fa fa-quote-left fa-3x text-primary position-absolute top-0 start-0 mt-n4 ms-5"></i>
+                    <p class="mb-3">Meal Prep with a Mediterranean Twist: Save time and eat healthy with easy meal prep ideas featuring Mediterranean ingredients. Learn to build balanced lunch bowls and snacks with big helpings of protein and veggies (hint: Thimar hummus and falafel, anyone?). From overnight oats with a savory kick to make-ahead dinner jars, meal prep just got a whole lot more delicious.</p>
+                   <!--- <div class="d-flex align-items-center">
+                        <img class="flex-shrink-0 rounded-circle" src="img/testimonial-1.jpg" alt="">
+                        <div class="ms-3">
+                            <h5 class="mb-1">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                    </div>-->
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5 ">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6 ">
+                    <img class="mb-4" src="img/logo w.png" width="150px" alt="#" />
+                    <p class="mb-0 text-light" id="footer-slogan"></p>
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-outline-light rounded-circle me-1"
+                            href="https://www.instagram.com/thimarfoods"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-square btn-outline-light rounded-circle me-1"
+                            href="https://www.facebook.com/thimarfoods1?ref=pages_you_manage#"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-outline-light rounded-circle me-0"
+                            href="https://eg.linkedin.com/company/thimarfoods"><i
+                                class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4" id="footer-address-title"></h4>
+                    <p><i class="fa fa-map-marker-alt me-3"></i><span id="footer-address"></span></p>
+                    <p><i class="fa fa-phone-alt me-3"></i><span id="footer-phone"></span></p>
+                    <p><i class="fa fa-envelope me-3"></i><span id="footer-email1"></span></p>
+                    <p><i class="fa fa-envelope me-3"></i><span id="footer-email2"></span></p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4" id="footer-quick-links"></h4>
+                    <a class="btn btn-link" href="about.html" id="footer-about"></a>
+                    <a class="btn btn-link" href="contact.html" id="footer-contact"></a>
+                    <a class="btn btn-link" href="Recipes.html" id="footer-recipes"></a>
+                    <a class="btn btn-link" href="product.html" id="footer-products"></a>
+                    <a class="btn btn-link" href="index.html" id="footer-home"></a>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        <p id="footer-rights"></p>
+                    </div>
+                    <div class="col-md-6 text-left text-md-end">
+                        <span id="footer-designed"></span>
+                        <a href="https://www.facebook.com/DeepSoft.TEC/" id="footer-designed-by"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script src="locales/lang-blog.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const savedLang = localStorage.getItem('lang');
+            const userLang = navigator.language || navigator.userLanguage;
+            const defaultLang = savedLang || (userLang.startsWith('ar') ? 'ar' : 'en');
+            setLanguage(defaultLang);
+            setContainersAlignment(defaultLang);
+
+            document.getElementById("lang-en").onclick = () => {
+                setLanguage("en");
+                localStorage.setItem('lang', 'en');
+                setContainersAlignment("en");
+            };
+            document.getElementById("lang-ar").onclick = () => {
+                setLanguage("ar");
+                localStorage.setItem('lang', 'ar');
+                setContainersAlignment("ar");
+            };
+        });
+
+        function setLanguage(lang) {
+            document.documentElement.lang = lang;
+            document.body.style.fontFamily = lang === "ar" ? "'Tajawal', Arial, sans-serif" : "'Open Sans', Arial, sans-serif";
+            setDirection(lang);
+            if (typeof translations !== "undefined" && translations[lang]) {
+                for (const key in translations[lang]) {
+                    const el = document.getElementById(key);
+                    if (el) el.innerHTML = translations[lang][key];
+                }
+            }
+        }
+
+        function setDirection(lang) {
+            if (lang === "ar") {
+                document.body.setAttribute("dir", "rtl");
+                document.body.classList.add("rtl");
+                document.body.style.textAlign = "right";
+            } else {
+                document.body.setAttribute("dir", "ltr");
+                document.body.classList.remove("rtl");
+                document.body.style.textAlign = "left";
+            }
+        }
+
+        function setContainersAlignment(lang) {
+            document.querySelectorAll('.container, .container-fluid').forEach(function (el) {
+                if (lang === "ar") {
+                    el.style.direction = "rtl";
+                    el.style.textAlign = "right";
+                } else {
+                    el.style.direction = "ltr";
+                    el.style.textAlign = "left";
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>

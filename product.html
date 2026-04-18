@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>THIMAR-FOODS | Products</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/fav-icon.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+        body[dir="rtl"],
+        body.rtl {
+            font-family: 'Tajawal', Arial, sans-serif !important;
+        }
+
+        body[dir="rtl"] h1,
+        body[dir="rtl"] h2,
+        body[dir="rtl"] h3,
+        body[dir="rtl"] h4,
+        body[dir="rtl"] h5,
+        body[dir="rtl"] h6,
+        body.rtl h1,
+        body.rtl h2,
+        body.rtl h3,
+        body.rtl h4,
+        body.rtl h5,
+        body.rtl h6,
+        body,
+        a {
+            font-family: 'Tajawal', Arial, sans-serif !important;
+            font-weight: 700 !important;
+        }
+
+        /* Footer spacing and alignment - unified for all pages */
+        .footer .row.g-5>div {
+            margin-bottom: 24px;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+
+        .footer .d-flex.pt-3 {
+            gap: 8px;
+        }
+
+        .footer .btn-link {
+            margin-bottom: 6px;
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .footer .text-light.mb-4 {
+            margin-bottom: 16px !important;
+        }
+
+        .footer .mb-0 {
+            margin-bottom: 8px !important;
+        }
+
+        .footer .copyright {
+            padding-top: 12px;
+            padding-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .footer .copyright .row>div {
+            margin-bottom: 0 !important;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+
+        .footer .copyright a {
+            margin-left: 4px;
+            margin-right: 4px;
+        }
+
+        @media (max-width: 767px) {
+            .footer .row.g-5>div {
+                margin-bottom: 16px;
+                padding-left: 8px;
+                padding-right: 8px;
+            }
+
+            .footer .copyright .row>div {
+                text-align: center !important;
+                padding-left: 8px;
+                padding-right: 8px;
+            }
+        }
+
+        /* RTL paddings and margins for elements */
+        body[dir="rtl"] .container,
+        body.rtl .container {
+            padding-right: 16px !important;
+            padding-left: 0 !important;
+        }
+
+        body[dir="rtl"] .text-start,
+        body.rtl .text-start {
+            text-align: right !important;
+        }
+
+        body[dir="rtl"] .text-end,
+        body.rtl .text-end {
+            text-align: left !important;
+        }
+
+        body[dir="rtl"] .me-1,
+        body.rtl .me-1 {
+            margin-left: 0.25rem !important;
+            margin-right: 0 !important;
+        }
+
+        body[dir="rtl"] .me-2,
+        body.rtl .me-2 {
+            margin-left: 0.5rem !important;
+            margin-right: 0 !important;
+        }
+
+        body[dir="rtl"] .me-3,
+        body.rtl .me-3 {
+            margin-left: 1rem !important;
+            margin-right: 0 !important;
+        }
+
+        body[dir="rtl"] .ms-1,
+        body.rtl .ms-1 {
+            margin-right: 0.25rem !important;
+            margin-left: 0 !important;
+        }
+
+        body[dir="rtl"] .ms-2,
+        body.rtl .ms-2 {
+            margin-right: 0.5rem !important;
+            margin-left: 0 !important;
+        }
+
+        body[dir="rtl"] .ms-3,
+        body.rtl .ms-3 {
+            margin-right: 1rem !important;
+            margin-left: 0 !important;
+        }
+
+        body[dir="rtl"] .ps-5,
+        body.rtl .ps-5 {
+            padding-right: 3rem !important;
+            padding-left: 0 !important;
+        }
+
+        body[dir="rtl"] .pe-0,
+        body.rtl .pe-0 {
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+        }
+
+        body[dir="rtl"] .text-left,
+        body.rtl .text-left {
+            text-align: right !important;
+        }
+
+        body[dir="rtl"] .text-right,
+        body.rtl .text-right {
+            text-align: left !important;
+        }
+    </style>
+</head>
+
+<!-- Spinner Start -->
+<div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+    <div class="spinner-border text-primary" role="status"></div>
+</div>
+<!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+
+    <div class="container-fluid fixed-top px-0 wow fadeIn" data-wow-delay="0.1s">
+        <div class="top-bar row gx-0 align-items-center d-none d-lg-flex">
+            <div class="col-lg-6 px-5 text-start text-primary">
+                <small class="nav_Edit"><i class="fa fa-map-marker-alt me-2"></i>
+                    <a href="https://www.google.com/maps/place/Thimar+company+for+food+manufacturing+and+packaging/@29.9739846,31.4990137,19.42z/data=!4m10!1m2!2m1!1smap+thimar+foods!3m6!1s0x1458236901f219d3:0x1face4708de44d2a!8m2!3d29.9741062!4d31.4997175!15sChBtYXAgdGhpbWFyIGZvb2RzkgEMbWFudWZhY3R1cmVyqgFAEAEqCiIGdGhpbWFyKAAyHhABIhpdfd9nCOsiYEEfYZ5P0WrA6AmenOPMtURWjzIQEAIiDHRoaW1hciBmb29kc-ABAA!16s%2Fg%2F11rr319kry?entry=ttu&g_ep=EgoyMDI1MDUwNy4wIKXMDSoASAFQAw%3D%3D"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="text-primary text-decoration-none hover-text-primary"
+                   id="topBarLocation"></a>
+            </small>
+            <small class="ms-2 nav_Edit">
+                <a class="text-primary" target="_blank" href="mailto:info@Thimar-foods.com">
+                     <i class="fa fa-envelope me-1"></i>
+                     <span id="topBarEmail"></span> 
+                </a>
+            </small>
+        </div>
+        <div class="col-lg-6 px-5 text-end text-primary">
+            <small id="followUs" class="nav_Edit_small"></small>
+            <a class="text-primary ms-3" href="https://www.facebook.com/thimarfoods1?ref=pages_you_manage#"><i class="fab fa-facebook-f"></i></a>
+            <a class="text-primary ms-3" href="https://eg.linkedin.com/company/thimarfoods"><i class="fab fa-linkedin-in"></i></a>
+            <a class="text-primary ms-3" href="https://www.instagram.com/thimarfoods"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-light py-lg-0 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+        <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+            <img src="img/logo.png" width="100px" alt="#" />
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-3 p-lg-0 gap-lg-2 gap-1">
+                <a href="index.html" class="nav-item nav-link active px-3" id="navHome"></a>
+                <a href="about.html" class="nav-item nav-link px-3" id="navAbout"></a>
+                <a href="product.html" class="nav-item nav-link px-3" id="navProducts"></a>
+               <!--<div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle px-3" data-bs-toggle="dropdown" id="navMore"></a>
+                    <div class="dropdown-menu m-0">
+                        <a href="blog.html" class="dropdown-item" id="navBlog"></a>
+                        <a href="Recipes.html" class="dropdown-item" id="navRecipes"></a>
+                    </div>
+                </div>-->
+                <a href="contact.html" class="nav-item nav-link px-3" id="navContact"></a>
+            </div>
+            <div class="d-flex align-items-center ms-lg-3 ms-1">
+                <a href="#" class="dropdown-item" id="lang-en"></a>
+                <a href="#" class="dropdown-item ms-2" id="lang-ar"></a>
+            </div>
+        </div>
+    </nav>
+</div>
+<!-- Navbar End -->
+<!-- Page Header Start -->
+<div class="container-fluid page-header mb-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container">
+        <h1 id="product-title" class="display-3 mb-3 animated slideInDown">Products</h1>
+        <nav aria-label="breadcrumb animated slideInDown">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a id="breadcrumb-home" class="text-body" href="index.html"></a></li>
+                <li class="breadcrumb-item"><a id="breadcrumb-pages" class="text-body"></a></li>
+                <li class="breadcrumb-item text-dark active" aria-current="page" id="breadcrumb-product"></li>
+            </ol>
+        </nav>
+    </div>
+</div>
+<!-- Page Header End -->
+<!-- Product Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+      <div class="row g-0 gx-5 align-items-center justify-content-center text-center">
+  <!-- العمود الأول -->
+  <div class="col-lg-7 d-flex justify-content-center justify-content-lg-center mb-4 mb-lg-0">
+    <div class="section-header text-center mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+      <h3 id="explore-flavors-title" class="display-5 mb-3">Explore Our Flavors</h3>
+      <h5 id="explore-flavors-desc" class="text-secondary">
+        And shop now to start your flavor adventure.
+      </h5>
+    </div>
+  </div>
+
+  <!-- العمود الثاني -->
+  <div class="col-lg-5 d-flex justify-content-center justify-content-lg-start wow slideInRight" data-wow-delay="0.1s">
+    <ul class="nav nav-pills flex-wrap justify-content-center justify-content-lg-start mb-5">
+      <li class="nav-item mt-1 me-2">
+        <a class="btn btn-outline-primary border-1 active rounded-pill" data-bs-toggle="pill" href="#tab-1" id="tab-classic">
+          Classic Hummus Flavors
+        </a>
+      </li>
+      <li class="nav-item mt-1 me-2">
+        <a class="btn btn-outline-primary border-1 rounded-pill" data-bs-toggle="pill" href="#tab-2" id="tab-north">
+          North African Flavors
+        </a>
+      </li>
+      <li class="nav-item mt-1 me-2">
+        <a class="btn btn-outline-primary border-1 rounded-pill" data-bs-toggle="pill" href="#tab-3" id="tab-levant">
+          Levantine Favorites
+        </a>
+      </li>
+      <li class="nav-item mt-1 me-2">
+        <a class="btn btn-outline-primary border-1 rounded-pill" data-bs-toggle="pill" href="#tab-4" id="tab-modern">
+          Modern & Fusion
+        </a>
+      </li>
+    </ul>
+  </div>
+</div>
+
+
+        <div class="tab-content">
+            <!-- Tab 1 Content -->
+            <div id="tab-1" class="tab-pane fade show active p-0">
+                <div class="row g-4 mb-5">
+                    <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/حمص بالطحينة.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g / 450g</div>
+                            </div>
+                            <div class="text-center  p-4" >
+                                <a id="product-name-1" class="d-block h5 mb-1 summary-text" href="product.html">Classic Hummus</a>
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-1" class="fa fa-eye text-primary me-2 text-center ">View detail</summary>
+                                    <p id="detail-desc-1" class="bg-primary text-white">
+                                        (250g / 450g / 1kg / 4kg):<br> Silky-smooth and creamy, this one needs no introduction. We take perfectly cooked chickpeas, blend them with lemon, garlic, tahini, and olive oil until velvety. The result? A timeless dip that’s endlessly versatile – spread it on sandwiches, swirl it into soups, or simply scoop with fresh pita.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/حمص بالشطة.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-2" class="d-block h5 mb-1" href="product.html">Spicy Hummus</a>
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-2" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-2" class="bg-primary text-white">
+                                        All the rich goodness of classic hummus, but turned up a notch. We add a pinch of chili pepper and a splash of cayenne for a gentle kick. It’s the same creamy chickpea foundation, now with a bit of fire – perfect for nachos, wraps, or any snack that needs a touch of heat.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 2 Content -->
+            <div id="tab-2" class="tab-pane fade show active p-0">
+                <div class="row g-4 mb-5">
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/بصارة.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-3" class="d-block h5 mb-1" href="product.html">Bissarah</a>
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-3" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-3" class="bg-primary text-white">
+                                        Sometimes called “Egyptian hummus,” our bissarah is a hearty mash of fava beans with a zesty blend of parsley, garlic, and cumin. Velvety and savory, it’s traditionally eaten with warm flatbread for breakfast – but we won’t judge if you enjoy it any time of day.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/فول محوج.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g / 500g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-4" class="d-block h5 mb-1" href="product.html">Foul Tahini</a>
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-4" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-4" class="bg-primary text-white">
+                                        A classic Egyptian fava bean dip elevated with tahini and a squeeze of lemon. Think of it as a protein-packed hummus alternative. Serve it hot or cold, ladled over rice or piled into a pita for a soul-satisfying meal.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/فول بزيت الزيتون.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g / 500g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-5" class="d-block h5 mb-1" href="product.html">Foul Olive Oil</a>
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-5" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-5" class="bg-primary text-white">
+                                        Similar to our Foul Tahini, but finished with a drizzle of extra-virgin olive oil for richness. The earthiness of fava beans meets the fruity notes of olive oil – a match made in Mediterranean heaven.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/فول بالزيت الحار.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-6" class="d-block h5 mb-1" href="product.html">Foul with Linseed Oil</a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-6" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-6" class="bg-primary text-white">
+                                        A modern spin on foul, using heart-healthy linseed (flaxseed) oil. You get the same creamy fava base with a nutty aroma and a boost of omega-3s. It’s a small twist that makes snack time feel both familiar and fresh.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/فول بالليمون المعصفر.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-7" class="d-block h5 mb-1" href="product.html">Foul with Lemon</a>
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-7" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-7" class="bg-primary text-white">
+                                        Fresh and zesty, this fava bean dip is brightened with plenty of lemon juice and a touch of garlic. It’s like sunshine in a bowl – tangy and uplifting. Great for cutting through rich flavors or just adding a citrusy punch to your morning bread.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/فول بالفلفل الحار.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-8" class="d-block h5 mb-1" href="product.html">Spicy Foul</a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-8" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-8" class="bg-primary text-white">
+                                       Spice lovers rejoice! We’ve added cracked black pepper and a hint of cumin to our fava bean dip for warmth and depth. Enjoy it with warm pita or use it as a savory side to your eggs – a little chili oil on top turns up the party.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <!-- Tab 3 Content -->
+            <div id="tab-3" class="tab-pane fade show active p-0">
+                <div class="row g-4 mb-5">
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/بابا غنوج.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-9" class="d-block h5 mb-1" href="product.html">Baba Ganoush</a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-9" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-9" class="bg-primary text-white">
+                                        Smoky, creamy, and utterly crave-worthy. Our baba is made from slow-roasted eggplant blended with tahini, garlic, and a squeeze of lemon. The result is a velvety dip that’s perfect on pita chips or as a side to grilled meats and veggie skewers.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/محمرة.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-10" class="d-block h5 mb-1" href="product.html">Muhammara</a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-10" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-10" class="bg-primary text-white">
+                                        Meet the roasted red pepper and walnut spread that’s famous from Aleppo to Amman. Smoky and slightly sweet, with crunchy walnuts and a touch of spice, this bright red dip is a festival of flavor. Use it as a sandwich spread, a dip for veggies, or a topping for your avocado toast for a Middle Eastern twist.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/ثومية.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g / 450g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-11" class="d-block h5 mb-1" href="product.html">Garlic Sauce </a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-11" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-11" class="bg-primary text-white">
+                                        Called toum in the Levant, our silky garlic sauce is famous for its fluffy, mayo-like texture and bold garlic punch. Perfect on shawarma, grilled chicken, or even drizzled over fries. It’s 99% garlic and 100% addictive – for real garlic lovers only.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/ثومية بالفلفل الحار.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-12" class="d-block h5 mb-1" href="product.html">Spicy Garlic Sauce</a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-12" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-12" class="bg-primary text-white">
+                                        All the creamy garlicky goodness of our classic toum, with extra chili kick. We blend in red pepper flakes for heat that goes just right with grilled veggies, spicy shawarma wraps, or even as a zesty burger spread. A little goes a long way, so use wisely (or not, we won’t judge).
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab 4 Content -->
+            <div id="tab-4" class="tab-pane fade show active p-0">
+                <div class="row g-4 mb-5">
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/حمص بالبنجر.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-13" class="d-block h5 mb-1" href="product.html">Hummus Beetroot</a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-13" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-13" class="bg-primary text-white">
+                                        A vibrant magenta hummus with the earthy sweetness of roasted beetroot. It looks as good as it tastes – creamy chickpeas get an antioxidant boost from beets. Serve it on toast with feta and arugula for a wow brunch, or scoop it up with crudités.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/حمص بالريحان.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-14" class="d-block h5 mb-1" href="product.html">Hummus Basil</a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-14" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-14"class="bg-primary text-white">
+                                        Imagine classic hummus getting cozy with pesto. Fresh basil, olive oil, and pine nuts join our chickpeas for a bright, herbaceous dip. Think Caprese-inspired: drizzle with olive oil, crumble some cherry tomatoes and fresh mozzarella on top – and dig in.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/حمص بدبس الرمان.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-15" class="d-block h5 mb-1" href="product.html">Hummus Pomegranate</a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-15" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-15" class="bg-primary text-white">
+                                        (Tart pomegranate meets creamy hummus in this playful flavor. Dried pomegranate seeds and a hint of sweet-spicy shatta give this dip a festive flair. We love it with grilled halloumi or slathered inside a flatbread for a flavor contrast that pops.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 product-item-wrapper" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/صلصة الطحينة.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-16" class="d-block h5 mb-1" href="product.html">Tahini Salad</a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-16" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-16" class="bg-primary text-white">
+                                         Not your everyday salad! Crunchy veggies and chickpeas are tossed in a lemony tahini dressing with fresh herbs. It’s hearty like a bowl and creamy like a dip. Perfect for meal prep or a quick lunch – eat it chilled or at room temp.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="product-item">
+                            <div class="position-relative bg-light overflow-hidden">
+                                <img class="img-fluid w-100" src="img/سلاطة مشوية.png" alt="">
+                                <div class="bg-secondary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">250g</div>
+                            </div>
+                            <div class="text-center p-4">
+                                <a id="product-name-17" class="d-block h5 mb-1" href="product.html">Roasted Salad</a>
+
+                            </div>
+                            <div class="d-flex border-top">
+                                <details class="w-100 text-center border-end py-2">
+                                    <summary id="view-detail-17" class="fa fa-eye text-primary me-2">View detail </summary>
+                                    <p id="detail-desc-17" class="bg-primary text-white">
+                                        Roasted root vegetables and greens get a zesty turmeric-tahini drizzle in this cozy bowl. Think carrots, cauliflower, and spinach, sprinkled with seeds. Hearty yet light, it’s a great side or main – especially when topped with a spoonful of our hummus or foul on the side.
+                                    </p>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-12 text-center">
+                <a id="browse-more" class="btn btn-primary rounded-pill py-3 px-5" href="">
+  Browse More Products
+</a>
+
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Product End -->
+
+
+<!-- Health & Ingredients Start -->
+<div class="container-fluid bg-primary bg-icon mt-5 py-6">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-md-6 wow fadeIn" data-wow-delay="0.1s">
+                <h1 id="health-title" class="display-5  text-primary mb-3">Health & Ingredients</h1>
+                <p id="health-desc" class="text-white mx-auto mb-0">At Thimar, we believe every snack should nourish both body and soul. That’s why we keep our labels clean and our ingredients real. No weird additives or hidden nasties – just tasty Mediterranean whole foods. Our dips are vegan, gluten-free, and packed with benefits: high in protein from chickpeas, healthy fats from tahini and olive oil, and loaded with fiber and flavor.</p>
+            </div>
+            <div class="col-md-5 text-md-end wow fadeIn" data-wow-delay="0.5s">
+                <a  class="btn  btn-light text-primary  rounded-pill py-3 me-5 px-5" href="about.html" id="visit-now">Visit Now</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Health & Ingredients End -->
+
+
+<!-- Testimonial Start -->
+  <!--  <div class="container-fluid bg-light bg-icon py-6">
+        <div class="container">
+            <div class="section-header text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+                <h1 class="display-5 mb-3">Customer Review</h1>
+                <p>Tempor ut dolore lorem kasd vero ipsum sit eirmod sit. Ipsum diam justo sed rebum vero dolor duo.</p>
+            </div>
+            <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
+                <div class="testimonial-item position-relative bg-white p-5 mt-4">
+                    <i class="fa fa-quote-left fa-3x text-primary position-absolute top-0 start-0 mt-n4 ms-5"></i>
+                    <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit diam amet diam et eos. Clita erat ipsum et lorem et sit.</p>
+                    <div class="d-flex align-items-center">
+                        <img class="flex-shrink-0 rounded-circle" src="img/testimonial-1.jpg" alt="">
+                        <div class="ms-3">
+                            <h5 class="mb-1">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item position-relative bg-white p-5 mt-4">
+                    <i class="fa fa-quote-left fa-3x text-primary position-absolute top-0 start-0 mt-n4 ms-5"></i>
+                    <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit diam amet diam et eos. Clita erat ipsum et lorem et sit.</p>
+                    <div class="d-flex align-items-center">
+                        <img class="flex-shrink-0 rounded-circle" src="img/testimonial-2.jpg" alt="">
+                        <div class="ms-3">
+                            <h5 class="mb-1">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item position-relative bg-white p-5 mt-4">
+                    <i class="fa fa-quote-left fa-3x text-primary position-absolute top-0 start-0 mt-n4 ms-5"></i>
+                    <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit diam amet diam et eos. Clita erat ipsum et lorem et sit.</p>
+                    <div class="d-flex align-items-center">
+                        <img class="flex-shrink-0 rounded-circle" src="img/testimonial-3.jpg" alt="">
+                        <div class="ms-3">
+                            <h5 class="mb-1">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item position-relative bg-white p-5 mt-4">
+                    <i class="fa fa-quote-left fa-3x text-primary position-absolute top-0 start-0 mt-n4 ms-5"></i>
+                    <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit diam amet diam et eos. Clita erat ipsum et lorem et sit.</p>
+                    <div class="d-flex align-items-center">
+                        <img class="flex-shrink-0 rounded-circle" src="img/testimonial-4.jpg" alt="">
+                        <div class="ms-3">
+                            <h5 class="mb-1">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>-->
+<!-- Testimonial End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer  pt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5 ">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6 ">
+                    <img class="mb-4" src="img/logo w.png"  width="150px" alt="#"/>
+                    <p class="mb-0 text-light fw-lighter" id="footer-slogan"></p>
+                    <div class="d-flex pt-3 gap-2">
+                        <a class="btn btn-square btn-outline-light rounded-circle" href="https://www.instagram.com/thimarfoods"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-square btn-outline-light rounded-circle" href="https://www.facebook.com/thimarfoods1?ref=pages_you_manage#"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-outline-light rounded-circle" href="https://eg.linkedin.com/company/thimarfoods"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4 " id="footer-address-title"></h4>
+                    <p>
+                        <i class="fa fa-map-marker-alt" style="margin-inline-end:8px;"></i>
+                        <span id="footer-address" class="fw-lighter"></span>
+                    </p>
+                    <p>
+                        <i class="fa fa-phone-alt" style="margin-inline-end:8px;"></i>
+                        <span id="footer-phone" class="fw-lighter" style="direction:ltr; unicode-bidi:embed;"></span>
+                    </p>
+                    <p>
+                        <i class="fa fa-envelope" style="margin-inline-end:8px;"></i>
+                        <span id="footer-email1" class="fw-lighter"></span>
+                    </p>
+                    <p>
+                        <i class="fa fa-envelope" style="margin-inline-end:8px;"></i>
+                        <span id="footer-email2" class="fw-lighter"></span>
+                    </p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4 " id="footer-quick-links" style="padding-inline-start:0;"></h4>
+                    <div class="d-flex flex-column align-items-start">
+                        <a class="btn btn-link fw-lighter" href="about.html" id="footer-about"></a>
+                        <a class="btn btn-link fw-lighter" href="contact.html" id="footer-contact"></a>
+                        <a class="btn btn-link fw-lighter" href="product.html" id="footer-products"></a>
+                        <a class="btn btn-link fw-lighter" href="index.html" id="footer-home"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                         <p id="footer-rights" class="footer_Edit"></p>
+                    </div>
+                    <div class="col-md-6 footer_end    footer_dir">
+                        <span id="footer-designed" class="footer_Edit"></span>
+                        <a href="https://www.facebook.com/DeepSoft.TEC/" id="footer-designed-by" class="fw-bold fs-6"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+
+<!-- Back to Top -->
+<a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+<!-- JavaScript Libraries -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="lib/wow/wow.min.js"></script>
+<script src="lib/easing/easing.min.js"></script>
+<script src="lib/waypoints/waypoints.min.js"></script>
+<script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+<!-- Template Javascript -->
+<script src="js/main.js"></script>
+<script src="locales/lang-product.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const savedLang = localStorage.getItem('lang');
+        const userLang = navigator.language || navigator.userLanguage;
+        const defaultLang = savedLang || (userLang.startsWith('ar') ? 'ar' : 'en');
+        setLanguage(defaultLang);
+        setDirection(defaultLang);
+        setContainersAlignment(defaultLang);
+
+        document.getElementById("lang-en").onclick = () => {
+            setLanguage("en");
+            setDirection("en");
+            localStorage.setItem('lang', 'en');
+            setContainersAlignment("en");
+        };
+        document.getElementById("lang-ar").onclick = () => {
+            setLanguage("ar");
+            setDirection("ar");
+            localStorage.setItem('lang', 'ar');
+            setContainersAlignment("ar");
+        };
+    });
+
+    function setDirection(lang) {
+        if (lang === "ar") {
+            document.body.setAttribute("dir", "rtl");
+            document.body.classList.add("rtl");
+            document.body.style.textAlign = "right";
+        } else {
+            document.body.setAttribute("dir", "ltr");
+            document.body.classList.remove("rtl");
+            document.body.style.textAlign = "left";
+        }
+    }
+
+    function setContainersAlignment(lang) {
+        document.querySelectorAll('.container, .container-fluid').forEach(function (el) {
+            if (lang === "ar") {
+                el.style.direction = "rtl";
+                el.style.textAlign = "right";
+            } else {
+                el.style.direction = "ltr";
+                el.style.textAlign = "left";
+            }
+        });
+    }
+
+    function setLanguage(lang) {
+        if (typeof translations !== "undefined" && translations[lang]) {
+            for (const key in translations[lang]) {
+                const el = document.getElementById(key);
+                if (el) el.innerHTML = translations[lang][key];
+            }
+        }
+    }
+</script>
+</body>
+
+</html>

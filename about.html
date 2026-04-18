@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>THIMAR-FOODS | About US</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="description" content="">
+<meta name="keywords" content="">
+
+  
+
+  
+   <!-- Favicon -->
+    <link href="img/fav-icon.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- إضافة خط Tajawal العربي -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Lora:wght@600;700&display=swap" rel="stylesheet"> 
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <!-- تحميل ملف الترجمة من مجلد locales -->
+    <script src="locales/lang-about.js"></script>
+    <style>
+        body[dir="rtl"], body.rtl {
+            font-family: 'Tajawal', Arial, sans-serif !important;
+        }
+        body[dir="rtl"] h1,
+        body[dir="rtl"] h2,
+        body[dir="rtl"] h3,
+        body[dir="rtl"] h4,
+        body[dir="rtl"] h5,
+        body[dir="rtl"] h6,
+        body.rtl h1,
+        body.rtl h2,
+        body.rtl h3,
+        body.rtl h4,
+        body.rtl h5,
+        body.rtl h6 {
+            font-family: 'Tajawal', Arial, sans-serif !important;
+            font-weight: 700 !important;
+        }
+        /* Apply font and bold to all headings regardless of direction */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Tajawal', Arial, sans-serif !important;
+            font-weight: 700 !important;
+        }
+        /* Footer spacing and alignment */
+        .footer .row.g-5 > div {
+            margin-bottom: 24px;
+        }
+        .footer .d-flex.pt-3 {
+            gap: 8px;
+        }
+        .footer .btn-link {
+            margin-bottom: 6px;
+            padding-left: 0;
+            padding-right: 0;
+        }
+        .footer .text-light.mb-4 {
+            margin-bottom: 16px !important;
+        }
+        .footer .mb-0 {
+            margin-bottom: 8px !important;
+        }
+        .footer .copyright {
+            padding-top: 12px;
+            padding-bottom: 8px;
+            font-size: 15px;
+        }
+        .footer .copyright .row > div {
+            margin-bottom: 0 !important;
+        }
+        .footer .copyright a {
+            margin-left: 4px;
+            margin-right: 4px;
+        }
+        @media (max-width: 767px) {
+            .footer .row.g-5 > div {
+                margin-bottom: 16px;
+            }
+            .footer .copyright .row > div {
+                text-align: center !important;
+            }
+        }
+        /* RTL paddings and margins for elements */
+        body[dir="rtl"] .container,
+        body.rtl .container {
+            padding-right: 16px !important;
+            padding-left: 0 !important;
+        }
+        body[dir="rtl"] .text-start,
+        body.rtl .text-start {
+            text-align: right !important;
+        }
+        body[dir="rtl"] .text-end,
+        body.rtl .text-end {
+            text-align: left !important;
+        }
+        body[dir="rtl"] .me-1,
+        body.rtl .me-1 { margin-left: 0.25rem !important; margin-right: 0 !important; }
+        body[dir="rtl"] .me-2,
+        body.rtl .me-2 { margin-left: 0.5rem !important; margin-right: 0 !important; }
+        body[dir="rtl"] .me-3,
+        body.rtl .me-3 { margin-left: 1rem !important; margin-right: 0 !important; }
+        body[dir="rtl"] .ms-1,
+        body.rtl .ms-1 { margin-right: 0.25rem !important; margin-left: 0 !important; }
+        body[dir="rtl"] .ms-2,
+        body.rtl .ms-2 { margin-right: 0.5rem !important; margin-left: 0 !important; }
+        body[dir="rtl"] .ms-3,
+        body.rtl .ms-3 { margin-right: 1rem !important; margin-left: 0 !important; }
+        body[dir="rtl"] .ps-5,
+        body.rtl .ps-5 { padding-right: 3rem !important; padding-left: 0 !important; }
+        body[dir="rtl"] .pe-0,
+        body.rtl .pe-0 { padding-left: 0 !important; padding-right: 0 !important; }
+        body[dir="rtl"] .text-left,
+        body.rtl .text-left { text-align: right !important; }
+        body[dir="rtl"] .text-right,
+        body.rtl .text-right { text-align: left !important; }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+<div class="container-fluid fixed-top px-0 wow fadeIn" data-wow-delay="0.1s">
+        <div class="top-bar row gx-0 align-items-center d-none d-lg-flex">
+            <div class="col-lg-6 px-5 text-start text-primary">
+                <small class="nav_Edit">
+                    <i class="fa fa-map-marker-alt me-2"></i>
+                    <a href="https://www.google.com/maps/place/Thimar+company+for+food+manufacturing+and+packaging/@29.9739846,31.4990137,19.42z/data=!4m10!1m2!2m1!1smap+thimar+foods!3m6!1s0x1458236901f219d3:0x1face4708de44d2a!8m2!3d29.9741062!4d31.4997175!15sChBtYXAgdGhpbWFyIGZvb2RzkgEMbWFudWZhY3R1cmVyqgFAEAEqCiIGdGhpbWFyKAAyHhABIhpdfd9nCOsiYEEfYZ5P0WrA6AmenOPMtURWjzIQEAIiDHRoaW1hciBmb29kc-ABAA!16s%2Fg%2F11rr319kry?entry=ttu&g_ep=EgoyMDI1MDUwNy4wIKXMDSoASAFQAw%3D%3D"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="text-primary text-decoration-none hover-text-primary"
+                   id="topBarLocation"></a>
+            </small>
+           <small class="ms-2 nav_Edit">
+                <a class="text-primary" target="_blank" href="mailto:info@Thimar-foods.com">
+                     <i class="fa fa-envelope me-1"></i>
+                     <span id="topBarEmail"></span> 
+                </a>
+            </small>
+        </div>
+        <div class="col-lg-6 px-5 text-end text-primary">
+            <small id="followUs" class="nav_Edit_small"></small>
+            <a class="text-primary ms-3" href="https://www.facebook.com/thimarfoods1?ref=pages_you_manage#"><i class="fab fa-facebook-f"></i></a>
+            <a class="text-primary ms-3" href="https://eg.linkedin.com/company/thimarfoods"><i class="fab fa-linkedin-in"></i></a>
+            <a class="text-primary ms-3" href="https://www.instagram.com/thimarfoods"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+    <nav class="navbar navbar-expand-lg navbar-light py-lg-0 px-lg-5 wow fadeIn" data-wow-delay="0.1s">
+        <a href="index.html" class="navbar-brand ms-4 ms-lg-0">
+            <img src="img/logo.png" width="100px" alt="#" />
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-3 p-lg-0 gap-lg-2 gap-1">
+                <a href="index.html" class="nav-item nav-link active px-3" id="navHome"></a>
+                <a href="about.html" class="nav-item nav-link px-3" id="navAbout"></a>
+                <a href="product.html" class="nav-item nav-link px-3" id="navProducts"></a>
+               <!--<div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle px-3" data-bs-toggle="dropdown" id="navMore"></a>
+                    <div class="dropdown-menu m-0">
+                        <a href="blog.html" class="dropdown-item" id="navBlog"></a>
+                        <a href="Recipes.html" class="dropdown-item" id="navRecipes"></a>
+                    </div>
+                </div>-->
+                <a href="contact.html" class="nav-item nav-link px-3" id="navContact"></a>
+            </div>
+            <div class="d-flex align-items-center ms-lg-3 ms-1">
+                <a href="#" class="dropdown-item" id="lang-en"></a>
+                <a href="#" class="dropdown-item ms-2" id="lang-ar"></a>
+            </div>
+        </div>
+    </nav>
+</div>
+<!-- Navbar End -->
+
+
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header mb-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container">
+            <h1 id="about-title" class="display-3 mb-3 animated slideInDown"></h1>
+            <nav aria-label="breadcrumb animated slideInDown">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a id="breadcrumb-home" class="text-body" href="index.html"></a></li>
+                    <li class="breadcrumb-item"><a id="breadcrumb-pages" class="text-body"></a></li>
+                    <li class="breadcrumb-item text-dark active" aria-current="page" id="breadcrumb-about"></li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+    <!-- About Start -->
+    <div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                <div class="about-img position-relative overflow-hidden p-5 pe-0">
+                    <img class="img-fluid w-100" src="img/about.png">
+                </div>
+            </div>
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                <h1 id="about-headline" class="display-5 mb-4"></h1>
+                <p id="about-desc" class="mb-4"></p>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- About End -->
+
+
+    <!--Our Story Start -->
+    <div class="container-fluid bg-primary bg-icon mt-5 py-4">
+        <div class="container">
+            <div class="row g-5 justify-content-center text-left mx-auto mb-5">
+                <div class="col-md-9 wow fadeIn" data-wow-delay="0.1s">
+                    <h1 id="story-title" class="display-5 text-center text-white mb- mt-2"></h1>
+                    <p id="story-desc" class="text-white mx-auto mb-0"></p>
+                    <hr>
+                    <h5 id="story-dream-title" class="text-white"></h5>
+                    <p id="story-dream-desc" class="text-white">
+                         take the soul-warming dips our grandparents loved and remix them for today’s busy, health-loving life. We’re a crew of flavor obsessives—street-food fans, food-science geeks, and heritage-hungry storytellers—who believe that good food is about culture, connection, and a big scoop of fun.
+                        <ul id="story-dream-list" class="text-white"></ul>
+                    </p>    
+                        
+    
+                            
+                     <h5 id="story-milestones-title" class="text-white"></h5>
+
+                            
+                       <ul id="story-milestones-list" class="text-white"></ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Our Story End -->
+
+
+    <!-- Health & Ingredients -->
+    <div class="container-fluid bg-light bg-icon py-6">
+        <div class="container">
+            <div class="section-header text-left mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 1000px;">
+                <h1 id="health-title" class="display-5 mb-3 text-center"></h1>
+                
+                <h6 id="health-desc"></h6>
+                <ul id="health-list" class="text-primary"></ul>
+                
+            </div>
+    
+         <div class="container">
+            <div class="section-header text-center mx-auto mb-5 m wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+                <h1 id="healthy-foods-title" class="display-5 mb-3"></h1>
+                <p id="healthy-foods-desc" class="text-center"></p>
+                
+            </div>
+            <div class="row g-4 mb-2">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="bg-white text-center h-100 p-4 p-xl-5">
+                        <img class="img-fluid mb-4 w-80" src="img/icon-1.png" alt="">
+                        <h4 id="feature-1-title" class="mt-lg-4 show-ltr"></h4>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="bg-white text-center h-100 p-4 p-xl-5">
+                        <img class="img-fluid mb-4 w-50 " src="img/icon-2.png" alt="">
+                        <h4 id="feature-2-title" class="mb-3 show-ltr"></h4>
+                    </div>
+                    
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="bg-white text-center h-100 p-4 p-xl-5">
+                        <img class="img-fluid mb-4 w-50" src="img/icon-3.png" alt="">
+                        <h4 id="feature-3-title" class="mb-3 show-ltr"></h4>
+                    </div>
+                </div>
+            </div>
+         </div>
+        </div>
+    </div>
+    <!-- Feature End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer  pt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5 ">
+            <div class="row g-5">
+                <div class="col-lg-4 col-md-6 ">
+                    <img class="mb-4" src="img/logo w.png"  width="150px" alt="#"/>
+                    <p class="mb-0 text-light" id="footer-slogan"></p>
+                    <div class="d-flex pt-3 gap-2">
+                        <a class="btn btn-square btn-outline-light rounded-circle" href="https://www.instagram.com/thimarfoods"><i class="fab fa-instagram"></i></a>
+                        <a class="btn btn-square btn-outline-light rounded-circle" href="https://www.facebook.com/thimarfoods1?ref=pages_you_manage#"><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-outline-light rounded-circle" href="https://eg.linkedin.com/company/thimarfoods"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4" id="footer-address-title"></h4>
+                    <p>
+                        <i class="fa fa-map-marker-alt" style="margin-inline-end:8px;"></i>
+                        <span id="footer-address"></span>
+                    </p>
+                    <p>
+                        <i class="fa fa-phone-alt" style="margin-inline-end:8px;"></i>
+                        <span id="footer-phone" style="direction:ltr; unicode-bidi:embed;"></span>
+                    </p>
+                    <p>
+                        <i class="fa fa-envelope" style="margin-inline-end:8px;"></i>
+                        <span id="footer-email1"></span>
+                    </p>
+                    <p>
+                        <i class="fa fa-envelope" style="margin-inline-end:8px;"></i>
+                        <span id="footer-email2"></span>
+                    </p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4" id="footer-quick-links" style="padding-inline-start:0;"></h4>
+                    <div class="d-flex flex-column align-items-start">
+                        <a class="btn btn-link fw-lighter" href="about.html" id="footer-about"></a>
+                        <a class="btn btn-link fw-lighter" href="contact.html" id="footer-contact"></a>
+                        <a class="btn btn-link fw-lighter" href="product.html" id="footer-products"></a>
+                        <a class="btn btn-link fw-lighter" href="index.html" id="footer-home"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                         <p id="footer-rights" class="footer_Edit"></p>
+                    </div>
+                    <div class="col-md-6 footer_end   footer_dir">
+                        <span id="footer-designed" class="footer_Edit"></span>
+                        <a href="https://www.facebook.com/DeepSoft.TEC/" id="footer-designed-by" class="fw-bold fs-6"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <!-- كود تفعيل الترجمة -->
+            <script src="locales/lang-about.js"></script>
+            <script>
+                document.addEventListener("DOMContentLoaded", function () {
+                    const savedLang = localStorage.getItem('lang');
+                    const userLang = navigator.language || navigator.userLanguage;
+                    const defaultLang = savedLang || (userLang.startsWith('ar') ? 'ar' : 'en');
+                    setLanguage(defaultLang);
+                    setDirection(defaultLang);
+                    setContainersAlignment(defaultLang);
+
+                    document.getElementById("lang-en").onclick = () => {
+                        setLanguage("en");
+                        setDirection("en");
+                        localStorage.setItem('lang', 'en');
+                        setContainersAlignment("en");
+                    };
+                    document.getElementById("lang-ar").onclick = () => {
+                        setLanguage("ar");
+                        setDirection("ar");
+                        localStorage.setItem('lang', 'ar');
+                        setContainersAlignment("ar");
+                    };
+                });
+
+                function setDirection(lang) {
+                    if (lang === "ar") {
+                        document.body.setAttribute("dir", "rtl");
+                        document.body.classList.add("rtl");
+                        document.body.style.textAlign = "right";
+                    } else {
+                        document.body.setAttribute("dir", "ltr");
+                        document.body.classList.remove("rtl");
+                        document.body.style.textAlign = "left";
+                    }
+                }
+
+                function setContainersAlignment(lang) {
+                    document.querySelectorAll('.container, .container-fluid').forEach(function (el) {
+                        if (lang === "ar") {
+                            el.style.direction = "rtl";
+                            el.style.textAlign = "right";
+                        } else {
+                            el.style.direction = "ltr";
+                            el.style.textAlign = "left";
+                        }
+                    });
+                }
+            </script>
+</body>
+
+</html>
